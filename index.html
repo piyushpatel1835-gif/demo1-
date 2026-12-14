@@ -1,1 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Apex Success Academy - Deoria | Best Coaching for JEE, NEET & Boards</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; }
+    body { background-color: #f8fafc; color: #1e293b; line-height: 1.6; }
+    header { background: linear-gradient(135deg, #1e3a8a, #2563eb); color: white; padding: 18px 20px; position: sticky; top: 0; z-index: 100; display: flex; justify-content: space-between; align-items: center; box-shadow: 0 2px 10px rgba(0,0,0,0.1); }
+    header h1 { font-size: 1.3rem; letter-spacing: 0.5px; }
+    .nav-btn { background: #facc15; color: #0f172a; padding: 8px 14px; border-radius: 6px; text-decoration: none; font-weight: bold; font-size: 0.85rem; }
+    .hero { background: linear-gradient(rgba(15, 23, 42, 0.85), rgba(30, 58, 138, 0.9)), url('https://unsplash.com') center/cover; color: white; text-align: center; padding: 60px 20px; }
+    .hero h2 { font-size: 2rem; margin-bottom: 12px; }
+    .hero p { font-size: 1rem; max-width: 600px; margin: 0 auto 24px; color: #e2e8f0; }
+    .btn-primary { background: #22c55e; color: white; padding: 12px 24px; border-radius: 8px; text-decoration: none; font-weight: bold; display: inline-block; margin: 5px; }
+    .btn-secondary { background: white; color: #1e3a8a; padding: 12px 24px; border-radius: 8px; text-decoration: none; font-weight: bold; display: inline-block; margin: 5px; }
+    .section { padding: 45px 20px; max-width: 1000px; margin: auto; }
+    .section-title { text-align: center; font-size: 1.6rem; color: #1e3a8a; margin-bottom: 28px; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 20px; }
+    .card { background: white; padding: 22px; border-radius: 12px; box-shadow: 0 4px 12px rgba(0,0,0,0.06); border-top: 4px solid #2563eb; }
+    .card h3 { color: #0f172a; margin-bottom: 8px; font-size: 1.2rem; }
+    .price { font-size: 1.25rem; font-weight: bold; color: #16a34a; margin: 10px 0; }
+    .card ul { list-style: none; font-size: 0.92rem; color: #475569; }
+    .card ul li { margin-bottom: 6px; }
+    .stats { background: #1e3a8a; color: white; padding: 35px 20px; text-align: center; display: flex; justify-content: space-around; flex-wrap: wrap; gap: 20px; }
+    .stat-box h3 { font-size: 1.8rem; color: #facc15; }
+    .contact-box { background: white; padding: 25px; border-radius: 12px; box-shadow: 0 4px 12px rgba(0,0,0,0.06); text-align: center; }
+    footer { background: #0f172a; color: #94a3b8; text-align: center; padding: 20px; font-size: 0.85rem; margin-top: 30px; }
+    #chat-toggle { position: fixed; bottom: 20px; right: 20px; background: #2563eb; color: white; border: none; padding: 14px 18px; border-radius: 50px; font-weight: bold; cursor: pointer; box-shadow: 0 4px 14px rgba(37,99,235,0.4); z-index: 999; }
+    #chat-box { display: none; position: fixed; bottom: 75px; right: 20px; width: 310px; background: white; border-radius: 12px; box-shadow: 0 8px 24px rgba(0,0,0,0.2); overflow: hidden; z-index: 999; border: 1px solid #cbd5e1; }
+    .chat-header { background: #1e3a8a; color: white; padding: 12px 15px; font-weight: bold; display: flex; justify-content: space-between; }
+    .chat-body { height: 220px; padding: 12px; overflow-y: auto; font-size: 0.88rem; background: #f1f5f9; }
+    .bot-msg { background: white; padding: 8px 12px; border-radius: 8px; margin-bottom: 8px; box-shadow: 0 1px 3px rgba(0,0,0,0.05); }
+    .user-msg { background: #2563eb; color: white; padding: 8px 12px; border-radius: 8px; margin-bottom: 8px; text-align: right; }
+    .chat-options { padding: 8px; background: white; display: flex; flex-wrap: wrap; gap: 5px; border-top: 1px solid #e2e8f0; }
+    .chat-options button { background: #e0e7ff; color: #1e3a8a; border: none; padding: 6px 10px; border-radius: 6px; font-size: 0.78rem; cursor: pointer; font-weight: 600; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Apex Academy Deoria</h1>
+    <a href="#contact" class="nav-btn">Free Demo Class</a>
+  </header>
+  <section class="hero">
+    <h2>Deoria's Most Trusted Institute for Board, JEE & NEET</h2>
+    <p>Experienced faculty, weekly test series, aur personal doubt counters ke saath apna selection pakka karein.</p>
+    <a href="https://wa.me" class="btn-primary">WhatsApp Enquiry</a>
+    <a href="#courses" class="btn-secondary">View Courses & Fees</a>
+  </section>
+  <div class="stats">
+    <div class="stat-box"><h3>500+</h3><p>Students Selected</p></div>
+    <div class="stat-box"><h3>98.4%</h3><p>Highest Board Score</p></div>
+    <div class="stat-box"><h3>10+ Yrs</h3><p>Teaching Experience</p></div>
+  </div>
+  <section class="section" id="courses">
+    <h2 class="section-title">Our Batches & Fee Structure</h2>
+    <div class="grid">
+      <div class="card">
+        <h3>Class 9th & 10th Foundation</h3>
+        <div class="price">₹800 / month</div>
+        <ul>
+          <li>✔ Science, Maths & English Complete Syllabus</li>
+          <li>✔ Weekly Sunday Test & Printed Notes</li>
+          <li>✔ Timing: 3:00 PM - 5:00 PM</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h3>Class 11th & 12th (PCM / PCB)</h3>
+        <div class="price">₹1,200 / month</div>
+        <ul>
+          <li>✔ NCERT + Board Exam Special Preparation</li>
+          <li>✔ Daily Doubt Clearing Session</li>
+          <li>✔ Timing: 4:00 PM - 6:30 PM</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h3>Target JEE / NEET Batch</h3>
+        <div class="price">₹1,800 / month</div>
+        <ul>
+          <li>✔ All-India Pattern Mock Test Series</li>
+          <li>✔ Individual Performance Tracking</li>
+          <li>✔ Timing: 7:00 AM - 10:00 AM</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+  <section class="section" id="contact">
+    <h2 class="section-title">Visit Our Center in Deoria</h2>
+    <div class="contact-box">
+      <p><strong>Address:</strong> Near Raghav Nagar Chauraha, Station Road, Deoria (U.P.) - 274001</p>
+      <p style="margin: 10px 0;"><strong>Call / WhatsApp:</strong> +91 99999-99999</p>
+      <a href="https://wa.me" class="btn-primary">Book Free Demo on WhatsApp</a>
+    </div>
+  </section>
+  <footer>
+    <p>© 2026 Apex Success Academy, Deoria. Designed & Powered by Local Student Web Agency.</p>
+  </footer>
+  <button id="chat-toggle" onclick="toggleChat()">💬 AI Enquiry</button>
+  <div id="chat-box">
+    <div class="chat-header">
+      <span>AI Admission Assistant</span>
+      <span style="cursor:pointer;" onclick="toggleChat()">✖</span>
+    </div>
+    <div class="chat-body" id="chat-body">
+      <div class="bot-msg">Namaste! 👋 Main Apex Academy ka AI Assistant hoon. Aap kya jaanna chahte hain?</div>
+    </div>
+    <div class="chat-options">
+      <button onclick="askBot('Fees kitni hai?')">Fees?</button>
+      <button onclick="askBot('Batch timings kya hain?')">Timings?</button>
+      <button onclick="askBot('Address kahan hai?')">Address?</button>
+      <button onclick="askBot('Free demo class milegi?')">Demo Class?</button>
+    </div>
+  </div>
+  <script>
+    function toggleChat() {
+      const box = document.getElementById('chat-box');
+      box.style.display = box.style.display === 'block' ? 'none' : 'block';
+    }
+    function askBot(question) {
+      const body = document.getElementById('chat-body');
+      body.innerHTML += `<div class="user-msg">${question}</div>`;
+      let reply = "";
+      if (question.includes('Fees')) reply = "Class 9-10 ke liye ₹800/month, Class 11-12 ke liye ₹1,200/month aur JEE/NEET ke liye ₹1,800/month hai.";
+      else if (question.includes('Timings')) reply = "Morning batch 7 AM se 10 AM aur Evening batches 3 PM se 6:30 PM tak chalte hain.";
+      else if (question.includes('Address')) reply = "Hamara center Raghav Nagar Chauraha, Station Road, Deoria mein sthit hai.";
+      else reply = "Bilkul! Aap 3 din ki Free Demo Class le sakte hain. Upar diye gaye WhatsApp button par click karein.";
+      setTimeout(() => {
+        body.innerHTML += `<div class="bot-msg">${reply}</div>`;
+        body.scrollTop = body.scrollHeight;
+      }, 300);
+    }
+  </script>
+</body>
+</html>
 
